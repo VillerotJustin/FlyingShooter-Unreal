@@ -1,0 +1,2 @@
+[1001/105804.976:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
+[1001/115840.926:ERROR:network_service_instance_impl.cc(330)] Network service crashed, restarting service.

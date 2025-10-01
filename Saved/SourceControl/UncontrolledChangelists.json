@@ -1,0 +1,26 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/BP_ThirdPersonCharacter2.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/ThirdPerson/Lvl_ThirdPerson.umap",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/Projectile.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/ThirdPerson/Blueprints/BP_ThirdPersonGameMode.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/EditorMeshes/Camera/MI_RailRig.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/EngineDebugMaterials/M_SimpleOpaque.uasset",
+				"C:/Program Files/Epic Games/UE_5.6/Engine/Content/EngineMaterials/NaniteHiddenSectionMaterial.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/Materials/WaterGun.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/StaticMeshes/water_gun.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/Textures/water_gun_texture_0.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/Textures/water_gun_texture_1.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Characters/Mannequins/Anims/Pistol/Aim/Shoot.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Characters/Mannequins/Anims/Pistol/MM_Pistol_DryFire_Montage.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Characters/Mannequins/Anims/Pistol/Fire.uasset"
+			]
+		}
+	]
+}
