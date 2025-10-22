@@ -5,7 +5,6 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/BP_ThirdPersonCharacter.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/BP_ThirdPersonCharacter2.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/ThirdPerson/Lvl_ThirdPerson.umap",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/Projectile.uasset",
@@ -17,6 +16,10 @@
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/StaticMeshes/water_gun.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/Textures/water_gun_texture_0.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Fab/Water_Gun/water_gun/Textures/water_gun_texture_1.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/D/VO/1K6VOG5I6PY9VKC8HW9JQT.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/A/WQ/H10FF9IU11L6YGMQRUQ5G8.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/1/TG/0I8X5MO05UQJUIL1QL0B5O.uasset",
+				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/TP4/BP_ThirdPersonCharacter.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Characters/Mannequins/Anims/Pistol/Aim/Shoot.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Characters/Mannequins/Anims/Pistol/MM_Pistol_DryFire_Montage.uasset",
 				"C:/Users/jvillerot/Documents/Unreal Projects/TP4/Content/Characters/Mannequins/Anims/Pistol/Fire.uasset"
